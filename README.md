@@ -1,50 +1,103 @@
-# Welcome to your Expo app 👋
+# Todo App with Biometric Authentication 🔐
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A secure and elegant **Todo application** built with **React Native** and **Expo** that features **biometric authentication** for enhanced privacy and security.
 
-## Get started
+---
 
-1. Install dependencies
+## APP UI 📷
 
-   ```bash
-   npm install
-   ```
+<img width="770" height="826" alt="image" src="https://github.com/user-attachments/assets/17a5f443-7872-4db0-9254-6264cd8b90e6" />
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## Features ✨
 
-In the output, you'll find options to open the app in a
+- 🔐 **Biometric Authentication**: Secure your todos with fingerprint or face recognition  
+- 📱 **Cross-Platform**: Works on iOS and Android devices  
+- 🎨 **Sleek UI**: Modern and intuitive user interface  
+- 🔍 **Search Functionality**: Quickly find your todos  
+- 💾 **Local Storage**: Data persists using AsyncStorage  
+- ✨ **Smooth Animations**: Enjoy fluid transitions and interactions  
+- 📋 **Basic CRUD Operations**: Create, read, update, and delete todos  
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Prerequisites 📦
 
-## Get a fresh project
+Before running this application, ensure you have:
 
-When you're ready, run:
+- **Node.js** (version 14 or higher)  
+- **Expo CLI** installed globally:  
 
-```bash
-npm run reset-project
+  ```
+  npm install -g expo-cli
+  ```
+- iOS Simulator (for iOS development) or Android Studio (for Android development)
+- For biometric authentication: A device with fingerprint scanner or facial recognition capabilities
+
+---
+
+## Installation 🚀
+
+1. Clone or download the project files
+2. Navigate to the project directory
+3. Install dependencies:
+
+```
+npm install
+```
+4. Start the development server:
+
+```
+expo start
+```
+5. Run on your preferred platform:
+   - Press `i` for iOS simulator
+   - Press `a` for Android emulator
+   - Or scan the QR code with Expo Go app on your physical device
+
+---
+
+## Usage ✅
+
+1. Upon launching the app, you'll be greeted with an authentication screen
+2. Use your device's biometric authentication (fingerprint or face recognition) to unlock the app
+3. If biometrics aren't available, use the fallback passcode option
+4. Once authenticated, you can:
+   - View your todo list
+   - Add new todos using the input at the bottom
+   - Mark todos as complete using the checkboxes
+   - Delete todos using the trash icon
+   - Search through your todos using the search bar
+
+---
+
+## Project Structure 📂
+
+```
+src/
+  components/     # Reusable components
+  screens/        # App screens
+  utils/          # Utility functions
+  assets/         # Images, fonts, etc.
+App.js            # Main application component
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## Dependencies 🛠️
 
-To learn more about developing your project with Expo, look at the following resources:
+### This project uses the following major dependencies:
+   - React Native
+   - Expo
+   - Expo Local Authentication (for biometric auth)
+   - React Navigation
+   - Async Storage (for data persistence)
+   - Expo Vector Icons
+   - Expo Checkbox
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+--- 
 
-## Join the community
+## Contributing 🤝
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Contributions are welcome! Please feel free to submit a Pull Request.
